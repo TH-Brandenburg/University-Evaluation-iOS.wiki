@@ -13,4 +13,6 @@ This Swift-Project uses [Cocoapods](https://cocoapods.org/pods/Alamofire) to man
 
 [SSZipArchive] (https://cocoapods.org/pods/SSZipArchive) (v1.3)
 
+[ImageViewer](https://cocoapods.org/pods/ImageViewer) (v2.0.6)
+
 Note: The library-versions represents the actual version at the time of the implementation and can vary in the future.
